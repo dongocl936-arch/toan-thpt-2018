@@ -1,5 +1,12 @@
 # Nhật ký cập nhật
 
+## 6.0
+
+- Thêm mã đề 9 với 22 câu biên soạn riêng. Tổng cộng 338 câu và 9 mã đề thi thử.
+- Thêm mục luyện theo dạng xuyên nhiều chủ đề, có lọc theo lớp, dạng câu và sổ câu sai. Có thể chọn tối đa 6, 12 hoặc 20 câu.
+- Sửa nút luyện lại chủ đề được gợi ý trong mục Thống kê.
+- Dùng lại tiến độ trên cùng trình duyệt và địa chỉ web. Bản sao lưu v5 vẫn dùng được.
+
 ## 5.0
 
 - Thêm mã đề 8 có 22 câu biên soạn riêng. Tổng cộng 316 câu và 8 mã đề thi thử.
