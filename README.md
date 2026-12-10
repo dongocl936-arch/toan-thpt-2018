@@ -1,4 +1,4 @@
-# Toán THPT 2018 Pro v4.0
+# Toán THPT 2018 Pro v5.0
 
 ## Mở trên máy tính
 
@@ -6,7 +6,9 @@
 2. Mở `index.html` bằng Chrome hoặc Edge.
 3. Chọn **Tổng quan**, **Học theo lớp**, **Thi thử** hoặc **Sổ câu sai**.
 
-Mã đề 5, 6 và 7 có nội dung riêng. Mã đề 1 đến 4 là các biến thể cùng ma trận. Mỗi đề có 90 phút và 22 câu chia thành ba phần. App lưu lịch sử và bài đang làm theo trình duyệt và địa chỉ truy cập. Khi nâng cấp một website trên cùng tên miền, app dùng lại khóa dữ liệu của bản 2.0. Khi đổi thiết bị, dùng **Sao lưu → Tải tệp tiến độ**, rồi chọn tệp JSON ở thiết bị mới. Bản sao gồm điểm luyện tập, sổ câu sai và lịch sử thi đã nộp. Bài thi đang làm cần được nộp trước khi chuyển thiết bị.
+Mã đề 5 đến 8 có nội dung riêng. Mã đề 1 đến 4 là các biến thể cùng ma trận. Mỗi đề có 90 phút và 22 câu chia thành ba phần. App lưu lịch sử và bài đang làm theo trình duyệt và địa chỉ truy cập. Khi nâng cấp một website trên cùng tên miền, app dùng lại khóa dữ liệu của bản 2.0. Khi đổi thiết bị, dùng **Sao lưu → Tải tệp tiến độ**, rồi chọn tệp JSON ở thiết bị mới. Bản sao gồm điểm luyện tập, sổ câu sai và lịch sử thi đã nộp. Bài thi đang làm cần được nộp trước khi chuyển thiết bị.
+
+Mục **Thống kê** tổng hợp lượt câu từ lịch sử thi còn lưu và các bài luyện nộp từ v5.0. Dùng bộ lọc lớp để xem tỉ lệ đúng và số câu trong sổ sai theo chủ đề. Các lượt luyện trước v5.0 vẫn giữ điểm cao nhất đã lưu.
 
 Ở cuối mỗi bài, chọn **Luyện nhanh theo dạng câu** để lấy tối đa 8 câu ngẫu nhiên. Điểm lượt luyện nhanh hiện khi nộp bài. Mốc 80% trên trang Tổng quan được tính từ lượt luyện toàn bộ chủ đề.
 

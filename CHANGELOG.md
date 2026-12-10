@@ -1,5 +1,11 @@
 # Nhật ký cập nhật
 
+## 5.0
+
+- Thêm mã đề 8 có 22 câu biên soạn riêng. Tổng cộng 316 câu và 8 mã đề thi thử.
+- Thêm thống kê tỉ lệ trả lời đúng theo chủ đề và khối lớp. Có nút luyện lại chủ đề đang có nhiều câu sai nhất trong khối đang xem.
+- Tệp sao lưu bổ sung thống kê các lượt luyện từ v5.0. Vẫn đọc được tệp sao lưu từ v4.0.
+
 ## 4.0
 
 - Thêm mã đề 7 với 22 câu biên soạn riêng và lời giải. Ngân hàng hiện có 294 câu và 7 mã đề.
