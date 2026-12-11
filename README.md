@@ -28,3 +28,4 @@ Nếu không tải lên được cả thư mục hay cả gói ZIP, giải nén 
 
 [Tài liệu GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 Phiên bản hiện tại: v6.0
+Phiên bản hiện tại: v15.3
